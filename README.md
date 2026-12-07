@@ -34,13 +34,18 @@ This project focuses on analyzing customer churn in a telecommunications company
 6. Recommendations
 
 ## Key Findings
-Add your actual top 3 findings and percentages here.
+1. Contract Type: Month-to-month customers have the highest churn rate at 42.71%, compared with 2.83% for two-year contract customers. Difference: 39.88 percentage points.
+2. Tenure Group: Customers with 0–12 months of tenure have the highest churn rate at 47.44%, compared with 9.51% for customers with 49–72 months of tenure. Difference: 37.93 percentage points.
+3. Payment Method: Customers using electronic checks have the highest churn rate at 45.29%, compared with 15.24% for customers using automatic credit card payments. Difference: 30.05 percentage points.
 
 ## Recommendations
-Add your three recommendations based on the analysis.
+1. Improve Contract Retention: Offer discounts and incentives to encourage month-to-month customers to move to long-term contracts.
+2. Strengthen Customer Onboarding: Introduce onboarding support, welcome offers, and special loyalty benefits to reduce early-stage customer churn.
+3. Promote Automatic Payments: Encourage customers to use automatic payments through bank transfers or credit cards with a simple setup process.
 
 ## Conclusion
-This project helped me understand customer behaviour, identify churn patterns, and develop practical data analysis skills using Python.
+The analysis shows that customer churn is strongly associated with contract type, customer tenure, and payment method. Month-to-month customers, new customers, and electronic check users have comparatively higher churn rates.
+By improving customer onboarding, offering long-term contract incentives, and promoting automatic payment methods, the company can take practical steps to improve customer retention and reduce churn.
 
 ## Dataset Source
 https://www.kaggle.com/datasets/blastchar/telco-customer-churn
